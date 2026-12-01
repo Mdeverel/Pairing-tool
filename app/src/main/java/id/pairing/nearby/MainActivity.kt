@@ -71,7 +71,7 @@ private fun Screen(nm: NearbyManager) {
 }
 
 @Composable
-private fun Live(nm: NearbyManager) {
+private fun ColumnScope.Live(nm: NearbyManager) {
     val cands = nm.peers.values.filter { it.state != PeerState.CONNECTED }.sortedBy { it.id }
     val full = nm.connectedCount >= NearbyManager.MAX
     Text("Saya ${nm.myName} · Terhubung: ${nm.connectedCount + 1}/${NearbyManager.MAX + 1} · terdeteksi: ${nm.peers.size}")
