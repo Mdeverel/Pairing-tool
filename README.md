@@ -13,3 +13,6 @@ memakai Google Nearby Connections (`P2P_CLUSTER`).
 2. Jalankan di minimal dua ponsel Android sungguhan (butuh Google Play Services).
 
 Persyaratan: minSdk 26, JDK 17.
+
+## Build APK otomatis
+Setiap push ke `main` menjalankan GitHub Actions. Unduh `app-debug.apk` dari tab **Actions**, bagian **Artifacts**.
